@@ -1,0 +1,107 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "confirm": "Confirmer",
+    "back": "Retour",
+    "error": "Une erreur est survenue",
+    "success": "Succès !",
+    "email": "Email",
+    "password": "Mot de passe",
+    "submit": "Valider"
+  },
+  "auth": {
+    "login": "Connexion",
+    "signup": "Inscription",
+    "logout": "Déconnexion",
+    "forgotPassword": "Mot de passe oublié ?",
+    "resetPassword": "Réinitialiser le mot de passe",
+    "noAccount": "Pas encore de compte ?",
+    "alreadyAccount": "Déjà un compte ?",
+    "companyName": "Nom de la société",
+    "loginSuccess": "Connexion réussie !",
+    "signupSuccess": "Compte créé avec succès !",
+    "resetSent": "Un email de réinitialisation a été envoyé.",
+    "passwordUpdated": "Mot de passe mis à jour !",
+    "newPassword": "Nouveau mot de passe",
+    "confirmPassword": "Confirmer le mot de passe"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "tabs": {
+      "tapx": "Mes cartes NFC",
+      "wheel": "Roue",
+      "clients": "Clients",
+      "account": "Compte"
+    },
+    "tapx": {
+      "title": "Cartes TapX",
+      "empty": "Aucune carte NFC créée",
+      "addCard": "Ajouter une carte",
+      "labelPlaceholder": "Ex : Carte entrée boutique",
+      "copyId": "Copier l'ID",
+      "copied": "Copié !",
+      "playLink": "Lien de jeu",
+      "redirectLink": "Lien de redirection NFC",
+      "confirmDelete": "Supprimer cette carte ?"
+    },
+    "wheel": {
+      "title": "Configuration de la roue",
+      "googlePlaceId": "Google Place ID",
+      "googlePlaceIdHelp": "Trouvez votre Place ID sur Google Maps",
+      "colors": "Couleurs",
+      "primaryColor": "Couleur principale",
+      "secondaryColor": "Couleur secondaire",
+      "bgColor": "Fond",
+      "lots": "Lots",
+      "addLot": "Ajouter un lot",
+      "lotName": "Nom du lot",
+      "lotChance": "Chance (%)",
+      "lotMailText": "Texte email",
+      "totalChance": "Total des chances",
+      "totalError": "La somme des chances ne peut pas dépasser 100%",
+      "preview": "Aperçu",
+      "savedSuccess": "Roue enregistrée !"
+    },
+    "clients": {
+      "title": "Participants",
+      "empty": "Aucun participant pour l'instant",
+      "email": "Email",
+      "phone": "Téléphone",
+      "lot": "Lot gagné",
+      "status": "Statut",
+      "date": "Date",
+      "card": "Carte",
+      "statuses": {
+        "pending": "En attente",
+        "used": "Utilisé",
+        "expired": "Expiré"
+      }
+    },
+    "account": {
+      "title": "Mon compte",
+      "companyName": "Nom de la société",
+      "email": "Email",
+      "language": "Langue",
+      "fr": "Français",
+      "en": "English",
+      "savedSuccess": "Compte mis à jour !"
+    }
+  },
+  "play": {
+    "title": "Tournez la roue !",
+    "subtitle": "Merci pour votre avis Google 🙏",
+    "emailLabel": "Votre email pour recevoir votre lot",
+    "phoneLabel": "Téléphone (optionnel)",
+    "spin": "Tourner !",
+    "spinning": "En cours...",
+    "won": "Vous avez gagné !",
+    "noLot": "Pas de chance cette fois…",
+    "emailSent": "Un email vous a été envoyé 🎉",
+    "tryAgain": "Retenter",
+    "invalidEmail": "Email invalide",
+    "wheelNotConfigured": "Roue non configurée"
+  }
+}

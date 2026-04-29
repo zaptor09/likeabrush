@@ -1,0 +1,68 @@
+// Schéma Prisma — TapX
+// Base de données PostgreSQL
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id          String   @id @default(cuid())
+  email       String   @unique
+  password    String
+  companyName String
+  lang        String   @default("fr")
+  createdAt   DateTime @default(now())
+
+  tapxs   TapX[]
+  wheel   Wheel?
+  clients Client[]
+
+  // Token de réinitialisation de mot de passe
+  resetToken          String?
+  resetTokenExpiresAt DateTime?
+}
+
+model TapX {
+  id        String   @id @default(cuid())
+  label     String
+  userId    String
+  createdAt DateTime @default(now())
+
+  user    User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  clients Client[]
+}
+
+model Wheel {
+  id             String  @id @default(cuid())
+  userId         String  @unique
+  googlePlaceId  String?
+  primaryColor   String  @default("#FF6B35")
+  secondaryColor String  @default("#4ECDC4")
+  bgColor        String  @default("#FFFFFF")
+  logoUrl        String?
+  // lots est un tableau JSON de type Lot[] (voir packages/shared)
+  lots           Json    @default("[]")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Client {
+  id        String   @id @default(cuid())
+  userId    String
+  tapxId    String
+  email     String
+  phone     String?
+  lotName   String
+  // Statuts : pending | used | expired
+  status    String   @default("pending")
+  createdAt DateTime @default(now())
+  validFrom DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tapx TapX @relation(fields: [tapxId], references: [id], onDelete: Cascade)
+}
